@@ -1,0 +1,2 @@
+# wikidatastatus
+Thoughts about Wikidata
